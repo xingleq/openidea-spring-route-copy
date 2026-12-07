@@ -4,7 +4,7 @@
 
 ## 本地试用
 
-1. 在 OpenIDEA 的「设置 → 插件」中，从齿轮菜单选择从磁盘安装插件，选中 `xingleq.spring-route-copy-0.1.1.oiplugin`。
+1. 在 OpenIDEA 的「设置 → 插件」中，从齿轮菜单选择从磁盘安装插件，选中 `xingleq.spring-route-copy-0.1.2.oiplugin`。
 2. 打开 Java Controller，点击方法映射注解（如 `@PostMapping`）所在行左侧的复制图标。
 3. 也可以把光标放在方法内，右键选择 **Copy Spring Route**。也可以在「设置 → 快捷键」中搜索该命令，为它绑定自己的快捷键。
 
@@ -36,7 +36,7 @@ mkdir -p dist
 cp target/wasm32-wasip2/release/openidea_spring_route_copy.wasm dist/plugin.wasm
 openidea-plugin check .
 openidea-plugin pack .
-openidea-plugin check xingleq.spring-route-copy-0.1.1.oiplugin
+openidea-plugin check xingleq.spring-route-copy-0.1.2.oiplugin
 ```
 
 [OpenIDEA plugin SDK](https://github.com/l0ng-ai/openidea/blob/v0.1.58/plugins/README.md) · [Community registry](https://github.com/l0ng-ai/openidea-plugins)
