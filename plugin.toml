@@ -1,0 +1,28 @@
+id = "xingleq.spring-route-copy"
+name = "Spring Route Copy"
+version = "0.1.1"
+description = "Copy the Spring MVC route of the Java method at the caret."
+authors = ["xingleq"]
+license = "MIT"
+categories = ["frameworks", "tools"]
+engines.openidea = "^1.21"
+wasm = "dist/plugin.wasm"
+activation = ["on-language:java", "on-command:*"]
+
+[capabilities]
+required = ["editor.read", "clipboard"]
+
+[[contributes.commands]]
+id = "copy-route"
+title = "Copy Spring Route"
+category = "Spring Route Copy"
+when = "editorLangId == java"
+
+[[contributes.menus]]
+menu = "editor.context"
+command = "copy-route"
+when = "editorLangId == java"
+
+[[contributes.providers]]
+kinds = ["gutter-actions"]
+languages = ["java"]

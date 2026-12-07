@@ -1,0 +1,21 @@
+[package]
+name = "openidea-spring-route-copy"
+version = "0.1.1"
+edition = "2024"
+license = "MIT"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+openidea-plugin = { git = "https://github.com/l0ng-ai/openidea", rev = "df1af844087375e459b6cfb366c10e3e76ee990c" }
+tree-sitter = "0.25"
+tree-sitter-java = "0.23"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
+panic = "abort"
+codegen-units = 1
